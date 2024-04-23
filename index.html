@@ -2,38 +2,198 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shmily's Personal Homepage</title>
     <link rel="icon" href="img/icon.png" type="image/x-icon">
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-    <header>
-        <h1>Shmily's Personal Homepage</h1>
-    </header>
     <nav>
-        <a href="index.html">Home</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="blog.html">Blog</a>
-        <a href="contact.html">Contact</a>
+        <div class="wrapper">
+            <div class="logo"><a href=''>Shmily's Personal Homepage</a></div><br>
+            <a href="#" class="tombol-menu">
+                <span class="garis"></span>
+                <span class="garis"></span>
+                <span class="garis"></span>
+            </a>            
+            <div class="menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
-    <div class="container">
+    <div class="wrapper">
+
+        <!-- home -->
         <section id="home">
-            <p
-                align="center"><img src="img/female.png"
-                height="400px"
-                width="300px">
-            <h2>About Me</h2>
-            Hi! My name is Shmily Pantow. I'm an Informatics Engineering student at
-            Sam Ratulangi University. I like listening to music and watching movies. 
-            I love pink, cat, and a lot of cute stuff. I will not only upload interesting 
-            articles here, but I will also share about my favorite things. Hope you enjoy it! 🩷
-            </section>
+            <img src="img/girl.png"/>
+            <div class="kolom">
+                <p></p>
+                <h2>Welcome !</h2>
+                <p class="deskripsi">About Me</p>
+                <p>My name is Shmily Pantow. I'm an Informatics Engineering student at
+                Sam Ratulangi University. I like listening to music and watching movies. 
+                I love pink, cat, and a lot of cute stuff. I will not only upload interesting 
+                articles here, but I will also share about my favorite things. Hope you enjoy it! 🩷</p>
+                <p></p>
+            </div>
+        </section>
+
+        <!-- gallery -->
+        <section id="gallery">
+            <div class="tengah">
+                <div class="kolom">
+                    <h3>My Collection</h3>
+                </div>
+
+                <div class="kolom">
+                    <p class="deskripsi">Favorite Albums</p>
+                </div>
+                <div class="tutor-list">
+                    <div class="kartu-tutor">
+                        <img src="img/alb-1.jpg" alt="Image 1">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/alb-2.jpg" alt="Image 2">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/alb-3.jpg" alt="Image 3">
+                    </div></div>
+
+                <div class="kolom">
+                    <p class="deskripsi">Favorite K-Movies</p>
+                </div>
+
+                <div class="tutor-list">
+                    <div class="kartu-tutor">
+                        <img src="img/mov-1.jpg" alt="Image 4">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/mov-2.jpg" alt="Image 5">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/mov-3.jpg" alt="Image 6">
+                    </div></div>
+
+                <div class="kolom">
+                    <p class="deskripsi">Favorite K-Dramas</p>
+                </div>
+
+                <div class="tutor-list">
+                    <div class="kartu-tutor">
+                        <img src="img/dra-1.jpg" alt="Image 7">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/dra-2.jpg" alt="Image 8">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/dra-3.jpg" alt="Image 9">
+                    </div></div>
+
+                <div class="kolom">
+                    <p class="deskripsi">Favorite Anime</p>
+                </div>
+
+                <div class="tutor-list">
+                    <div class="kartu-tutor">
+                        <img src="img/ani-1.jpg" alt="Image 10">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/ani-2.jpg" alt="Image 11">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/ani-3.jpg" alt="Image 12">
+                    </div></div>
+
+                <div class="kolom">
+                    <p class="deskripsi">Favorite Ghibli Movies</p>
+                </div>
+
+                <div class="tutor-list">
+                    <div class="kartu-tutor">
+                        <img src="img/ghi-1.jpg" alt="Image 13">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/ghi-2.jpg" alt="Image 14">
+                    </div>
+                    <div class="kartu-tutor">
+                        <img src="img/ghi-3.jpg" alt="Image 15">
+                    </div>
+    
+                </div>
+            </div>
+        </section>
+
+        <!-- blog -->
+        <section id="blog">
+            <div class="kolom">
+                <h3>My Works</h3>
+                <h4>10 Tempat Wisata Terbaik di Indonesia yang Mendunia, Alamnya Indah</h4>
+                <p><img src="img/art-1.jpg" alt="Image 16"></p>
+                <p>Tempat wisata terbaik di Indonesia tentu sudah banyak diketehui wisatawan mancanegara. Bahkan destinasi-destinasi
+                    seperti Bali telah menjadi tempat liburan langganan turis dalam negeri maupun mancanegara. Namun, tidak hanya
+                    Bali saja tempat wisata yang mengagumkan di Indonesia. Banyak sekali tempat wisata yang unik dan tidak bisa
+                    ditemukan di tempat lainnya yang ada di Indonesia. Bahkan Indonesia memang sudah menjadi tempat favorit untuk
+                    liburan para turis mancanegara, beberapa bintang Hollywood pernah menikmati keindahan wisata Indonesia. Tempat
+                    wisata terbaik di Indonesia tentunya memiliki keindahan tersendiri yang tidak dimiliki tempat lain. Hal inilah
+                    yang tentunya membuat banyak orang tertarik mengunjunginya. Mulai dari tempat wisata berupa dataran tinggi bahkan
+                    sampai daerah wisata dengan lautan yang indah bisa kamu temukan di Indonesia.</p>
+                <p><a href="https://www.liputan6.com/hot/read/5307148/10-tempat-wisata-terbaik-di-indonesia-yang-mendunia-alamnya-indah?page=2" class="tbl-biru">Baca Selengkapnya</a></p><br>
+                
+                <h4>12 Lagu NCT DREAM Cocok Didengar saat Santai, Merdu!</h4>
+                <p><img src="img/art-2.jpg" alt="Image 17"></p>
+                <p>NCT Dream dikenal memiliki vibe ceria dan lagu yang positif. Tidak salah kalau lagu-lagunya banyak didengarkan agar lebih
+                    semangat menjalani hari. Nah, buat kamu yang saat ini sedang butuh playlist baru, deretan lagu NCT DREAM ini cocok kamu
+                    putar untuk menambah semangatmu. Gak perlu berlama-lama lagi, langsung simak lagu Korea mereka di bawah ini.</p>
+                <p><a href="https://www.idntimes.com/korea/kpop/naila-yuhanis/lagu-nct-dream-c1c2-3" class="tbl-biru">Baca Selengkapnya</a></p><br>
+                
+                <h4>Universitas Sam Ratulangi (UNSRAT) - Info Jurusan, Biaya, dan Beasiswa</h4>
+                <p><img src="img/art-3" alt="Image 18"></p>
+                <p>Sejarah panjang Universitas Sam Ratulangi dimulai pada 1 Oktober 1954 dengan didirikannya Universitas Pinaesaan. Setelah
+                    beberapa kali berubah status dan nama, akhirnya pada tanggal 14 September 1965, berdasarkan Surat Keputusan Presiden
+                    Republik Indonesia Nomor 277, berdirilah Universitas Sam Ratulangi. Universitas ini terletak di Kota Manado, ibukota
+                    Provinsi Sulawesi Utara. Sebagai kota pantai, Manado memiliki garis pantai sepanjang 18,7 kilometer. Quipperian yang
+                    menyukai laut dan pantai bisa menikmati keindahan alam bawah lautnya yang terkenal itu sambil berkuliah di kampus ini.</p>
+                <p><a href="https://campus.quipper.com/directory/universitas-sam-ratulangi" class="tbl-biru">Baca Selengkapnya</a></p>
+            </div>
+        </section>
     </div>
-    <footer>
-        <p>&copy; 2024 | Shmily Pantow</p>
-    </footer>
-    </body>
+
+    <!-- contact -->
+    <div id="contact">
+        <div class="wrapper">
+            <h3>Contact Me</h3>
+                <p>Email : shmilypantow026@student.unsrat.ac.id</p>
+                <p>Phone : (+62) 895 3299 7421 4</p>
+                <form
+                action="https://formspree.io/f/xeqwdykj"
+                method="POST"
+                class="contact-form">
+                <input type="text" placeholder="Name" name="name" /><p>
+                <input type="email" placeholder="Email" name="email" /></p>
+                <p><textarea
+                    name="message"
+                    id="message"
+                    cols="30"
+                    rows="10"
+                    placeholder="Message"></textarea>
+                </p>
+                <p>
+                  <button class="btn-submit">Send Message</button>
+                </p>
+              </form>        
+        </div>
+    </div>
+
+    <div id="copyright">
+        <div class="wrapper">
+            &copy; 2024 - Shmily Pantow <b>All Rights Reserved.</b>
+        </div>
+    </div>
+</body>
 </html>
